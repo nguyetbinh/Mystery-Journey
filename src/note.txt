@@ -1,0 +1,2 @@
+++ -std=c++17 -Wall -Wextra $(pkg-config --cflags SDL2 SDL2_image SDL2_mixer SDL2_ttf) -o game src/*.cpp $(pkg-config --libs SDL2 SDL2_image SDL2_mixer SDL2_ttf)
+./game
